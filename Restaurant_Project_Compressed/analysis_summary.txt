@@ -1,0 +1,10 @@
+RESTAURANT DATA SCIENCE ANALYSIS REPORT
+============================================================
+
+Number of Restaurants: 9551
+Number of Features: 25
+
+Most Common Price Range: 1
+Overall Average Rating: 2.666
+Online Delivery Percentage: 25.66%
+Table Booking Percentage: 12.12%
